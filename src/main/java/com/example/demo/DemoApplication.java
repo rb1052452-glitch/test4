@@ -7,7 +7,11 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class DemoApplication {
 
 	public static void main(String[] args) {
+
 		int a=300;
+
+		boolean b=true;
+
 		SpringApplication.run(DemoApplication.class, args);
 	}
 
