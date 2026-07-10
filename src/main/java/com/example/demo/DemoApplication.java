@@ -8,7 +8,7 @@ public class DemoApplication {
 
 	public static void main(String[] args) {
 		int a=200;
-		char a='A';
+		char a='C';
 		SpringApplication.run(DemoApplication.class, args);
 	}
 
