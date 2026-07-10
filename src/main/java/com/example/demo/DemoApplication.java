@@ -10,7 +10,7 @@ public class DemoApplication {
 
 		int a=300;
 
-		boolean b=false;
+		String s="Rahul"
 
 		SpringApplication.run(DemoApplication.class, args);
 	}
