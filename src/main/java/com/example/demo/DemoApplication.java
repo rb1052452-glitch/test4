@@ -7,6 +7,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class DemoApplication {
 
 	public static void main(String[] args) {
+		int a=100;
+		int b=200;
 		SpringApplication.run(DemoApplication.class, args);
 	}
 
