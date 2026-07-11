@@ -8,8 +8,7 @@ public class DemoApplication {
 
 	public static void main(String[] args) {
 		int a=200;
-		String s="rahul";
-		char a='A';
+		String name="deepak"
 		SpringApplication.run(DemoApplication.class, args);
 	}
 
