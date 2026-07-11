@@ -8,7 +8,11 @@ public class DemoApplication {
 
 	public static void main(String[] args) {
 		int a=200;
+
 		String name="deepak"
+
+		boolean b=true;
+
 		SpringApplication.run(DemoApplication.class, args);
 	}
 
